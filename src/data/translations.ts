@@ -1,0 +1,230 @@
+export const translations = {
+  en: {
+    common: {
+      loading: 'Loading...',
+      error: 'Something went wrong',
+      success: 'Success!',
+      cancel: 'Cancel',
+      save: 'Save',
+      delete: 'Delete',
+      edit: 'Edit',
+      view: 'View',
+      close: 'Close',
+      next: 'Next',
+      previous: 'Previous',
+      start: 'Start',
+      continue: 'Continue',
+      complete: 'Complete',
+      retry: 'Retry',
+      offline: 'Offline Mode',
+      online: 'Online',
+      sync: 'Sync Data'
+    },
+    auth: {
+      login: 'Login',
+      register: 'Sign Up',
+      logout: 'Logout',
+      email: 'Email',
+      password: 'Password',
+      name: 'Full Name',
+      grade: 'Grade',
+      school: 'School',
+      role: 'Role',
+      student: 'Student',
+      teacher: 'Teacher',
+      welcomeBack: 'Welcome Back!',
+      createAccount: 'Create Account',
+      forgotPassword: 'Forgot Password?'
+    },
+    dashboard: {
+      welcome: 'Welcome',
+      myProgress: 'My Progress',
+      continueStudying: 'Continue Studying',
+      points: 'Points',
+      level: 'Level',
+      streak: 'Day Streak',
+      badges: 'Badges',
+      leaderboard: 'Leaderboard',
+      recentActivity: 'Recent Activity'
+    },
+    subjects: {
+      math: 'Mathematics',
+      science: 'Science', 
+      technology: 'Technology',
+      engineering: 'Engineering',
+      all: 'All Subjects'
+    },
+    lesson: {
+      startLesson: 'Start Lesson',
+      lessonComplete: 'Lesson Complete!',
+      quiz: 'Quiz',
+      activities: 'Activities',
+      summary: 'Summary',
+      progress: 'Progress',
+      timeSpent: 'Time Spent',
+      accuracy: 'Accuracy',
+      downloadOffline: 'Download for Offline'
+    },
+    teacher: {
+      dashboard: 'Teacher Dashboard',
+      students: 'Students',
+      analytics: 'Analytics',
+      createContent: 'Create Content',
+      classOverview: 'Class Overview',
+      studentProgress: 'Student Progress',
+      assignHomework: 'Assign Homework'
+    }
+  },
+  hi: {
+    common: {
+      loading: 'लोड हो रहा है...',
+      error: 'कुछ गलत हुआ',
+      success: 'सफल!',
+      cancel: 'रद्द करें',
+      save: 'सहेजें',
+      delete: 'हटाएं',
+      edit: 'संपादित करें',
+      view: 'देखें',
+      close: 'बंद करें',
+      next: 'अगला',
+      previous: 'पिछला',
+      start: 'शुरू करें',
+      continue: 'जारी रखें',
+      complete: 'पूरा करें',
+      retry: 'पुनः प्रयास',
+      offline: 'ऑफलाइन मोड',
+      online: 'ऑनलाइन',
+      sync: 'डेटा सिंक करें'
+    },
+    auth: {
+      login: 'लॉग इन',
+      register: 'साइन अप',
+      logout: 'लॉग आउट',
+      email: 'ईमेल',
+      password: 'पासवर्ड',
+      name: 'पूरा नाम',
+      grade: 'कक्षा',
+      school: 'स्कूल',
+      role: 'भूमिका',
+      student: 'छात्र',
+      teacher: 'शिक्षक',
+      welcomeBack: 'वापस स्वागत है!',
+      createAccount: 'खाता बनाएं',
+      forgotPassword: 'पासवर्ड भूल गए?'
+    },
+    dashboard: {
+      welcome: 'स्वागत',
+      myProgress: 'मेरी प्रगति',
+      continueStudying: 'पढ़ाई जारी रखें',
+      points: 'अंक',
+      level: 'स्तर',
+      streak: 'दिन की श्रृंखला',
+      badges: 'बैज',
+      leaderboard: 'लीडरबोर्ड',
+      recentActivity: 'हाल की गतिविधि'
+    },
+    subjects: {
+      math: 'गणित',
+      science: 'विज्ञान',
+      technology: 'प्रौद्योगिकी',
+      engineering: 'इंजीनियरिंग',
+      all: 'सभी विषय'
+    },
+    lesson: {
+      startLesson: 'पाठ शुरू करें',
+      lessonComplete: 'पाठ पूरा!',
+      quiz: 'प्रश्नोत्तरी',
+      activities: 'गतिविधियां',
+      summary: 'सारांश',
+      progress: 'प्रगति',
+      timeSpent: 'समय व्यतीत',
+      accuracy: 'सटीकता',
+      downloadOffline: 'ऑफलाइन के लिए डाउनलोड करें'
+    },
+    teacher: {
+      dashboard: 'शिक्षक डैशबोर्ड',
+      students: 'छात्र',
+      analytics: 'एनालिटिक्स',
+      createContent: 'सामग्री बनाएं',
+      classOverview: 'कक्षा अवलोकन',
+      studentProgress: 'छात्र प्रगति',
+      assignHomework: 'होमवर्क असाइन करें'
+    }
+  },
+  te: {
+    common: {
+      loading: 'లోడ్ అవుతోంది...',
+      error: 'ఏదో తప్పు జరిగింది',
+      success: 'విజయం!',
+      cancel: 'రద్దు చేయి',
+      save: 'సేవ్ చేయి',
+      delete: 'తొలగించు',
+      edit: 'సవరించు',
+      view: 'చూడు',
+      close: 'మూసివేయి',
+      next: 'తదుపరి',
+      previous: 'మునుపటి',
+      start: 'ప్రారంభించు',
+      continue: 'కొనసాగించు',
+      complete: 'పూర్తి చేయి',
+      retry: 'మళ్ళీ ప్రయత్నించు',
+      offline: 'ఆఫ్‌లైన్ మోడ్',
+      online: 'ఆన్‌లైన్',
+      sync: 'డేటా సింక్ చేయి'
+    },
+    auth: {
+      login: 'లాగిన్',
+      register: 'సైన్ అప్',
+      logout: 'లాగ్ అవుట్',
+      email: 'ఇమెయిల్',
+      password: 'పాస్‌వర్డ్',
+      name: 'పూర్తి పేరు',
+      grade: 'తరగతి',
+      school: 'పాఠశాల',
+      role: 'పాత్র',
+      student: 'విద్యార్థి',
+      teacher: 'గురువు',
+      welcomeBack: 'తిరిగి స్వాగతం!',
+      createAccount: 'ఖాతా సృష్టించు',
+      forgotPassword: 'పాస్‌వర్డ్ మర్చిపోయారా?'
+    },
+    dashboard: {
+      welcome: 'స్వాగతం',
+      myProgress: 'నా పురోగతి',
+      continueStudying: 'చదువు కొనసాగించు',
+      points: 'పాయింట్లు',
+      level: 'స్థాయి',
+      streak: 'రోజుల వరుస',
+      badges: 'బ్యాడ్జులు',
+      leaderboard: 'లీడర్‌బోర్డ్',
+      recentActivity: 'ఇటీవలి కార్యకలాపం'
+    },
+    subjects: {
+      math: 'గణితం',
+      science: 'విజ్ఞానం',
+      technology: 'సాంకేతికత',
+      engineering: 'ఇంజనీరింగ్',
+      all: 'అన్ని విషయాలు'
+    },
+    lesson: {
+      startLesson: 'పాఠం ప్రారంభించు',
+      lessonComplete: 'పాఠం పూర్తి!',
+      quiz: 'క్విజ్',
+      activities: 'కార్యకలాపాలు',
+      summary: 'సారాంశం',
+      progress: 'పురోగతి',
+      timeSpent: 'గడిపిన సమయం',
+      accuracy: 'ఖచ్చితత్వం',
+      downloadOffline: 'ఆఫ్‌లైన్ కోసం డౌన్‌లోడ్ చేయి'
+    },
+    teacher: {
+      dashboard: 'గురువు డ్యాష్‌బోర్డ్',
+      students: 'విద్యార్థులు',
+      analytics: 'విశ్లేషణలు',
+      createContent: 'కంటెంట్ సృష్టించు',
+      classOverview: 'క్లాస్ అవలోకనం',
+      studentProgress: 'విద్యార్థి పురోగతి',
+      assignHomework: 'ఇంటి పని అప్పగించు'
+    }
+  }
+};
